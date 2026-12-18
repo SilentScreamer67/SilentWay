@@ -1,0 +1,16 @@
+# Compiled font binaries and release archives (distributed via GitHub Releases)
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.zip
+*.ufo/
+
+# Generated HTML specimens (replaced by specimens/*.svg in the repository)
+Web.html
+Workshop.html
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
